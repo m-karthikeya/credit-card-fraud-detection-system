@@ -1,0 +1,39 @@
+# Virtual environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Model files (large / binary)
+models/*.pkl
+
+# Output files
+outputs/*
+!outputs/.gitkeep
+
+# Images (keep only selected ones if needed)
+images/*
+!images/confusion_matrix.png
+!images/Animation.gif
+
+# Dataset (optional - usually avoid pushing large data)
+data/*
+!data/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
